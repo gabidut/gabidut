@@ -1,7 +1,7 @@
 ![](hey.png)
 
 <div align="center">
-  <h1>Hi, I'm <a href="https://gabidut76.fr">gabidut76</a> 👋</h1>
+  <h1>I'm <a href="https://gabidut76.fr">gabidut76</a> 👋</h1>
   <p><strong>French Computer Science Student & Aspiring Radio Amateur 📡</strong></p>
   <p>
     <a href="https://www.root-me.org/gabidut76">
