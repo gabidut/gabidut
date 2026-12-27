@@ -1,14 +1,14 @@
 ![](hey.png)
 
 <div align="center">
-  <h1>I'm <a href="https://gabidut76.fr">gabidut76</a> 👋</h1>
+  <h1>I'm <a href="https://gabidut76.fr">gabidut</a> 👋</h1>
   <p><strong>French Computer Science Student & Aspiring Radio Amateur 📡</strong></p>
   <p>
     <a href="https://www.root-me.org/gabidut76">
-      <img src="https://img.shields.io/badge/Root--Me-gabidut76-181717?style=for-the-badge&logo=rootme&logoColor=white" alt="Root-Me" />
+      <img src="https://img.shields.io/badge/Root--Me-gabidut-181717?style=for-the-badge&logo=rootme&logoColor=white" alt="Root-Me" />
     </a>
     <a href="https://discord.com/users/376277468627337238">
-      <img src="https://img.shields.io/badge/Discord-gabidut76-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+      <img src="https://img.shields.io/badge/Discord-gabidut-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
     </a>
   </p>
 </div>
