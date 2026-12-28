@@ -2,7 +2,7 @@
 
 <div align="center">
   <h1>I'm <a href="https://gabidut76.fr">gabidut</a> 👋</h1>
-  <p><strong>French Computer Science Student & Aspiring Radio Amateur 📡</strong></p>
+  <p><strong>French Computer Science Worker & Aspiring Radio Amateur 📡</strong></p>
   <p>
     <a href="https://www.root-me.org/gabidut76">
       <img src="https://img.shields.io/badge/Root--Me-gabidut-181717?style=for-the-badge&logo=rootme&logoColor=white" alt="Root-Me" />
